@@ -5,7 +5,10 @@
       "it": "Archivio della collezione di videogiochi: titoli letti dalle foto degli scaffali, metadati e copertine da IGDB, sito statico di consultazione.",
       "en": "A personal video-game collection archive: titles read from shelf photos, metadata and covers from IGDB, and a static site to browse them."
     },
-    "tags": ["JavaScript", "SQLite"],
+    "tags": [
+      "JavaScript",
+      "SQLite"
+    ],
     "liveUrl": "https://games.byluke.org",
     "repoUrl": "https://github.com/LukePalmDev/game-archive"
   },
@@ -15,7 +18,9 @@
       "it": "Archivio indipendente dei prodotti Apple, con specifiche e confronto. Dati in JSON e CSV; sito statico, senza backend.",
       "en": "An independent archive of Apple products, with specs and comparison. Data lives in JSON and CSV; the site is static, with no backend."
     },
-    "tags": ["JavaScript"],
+    "tags": [
+      "JavaScript"
+    ],
     "liveUrl": "https://apple.byluke.org",
     "repoUrl": "https://github.com/LukePalmDev/apple-archive"
   },
@@ -25,7 +30,9 @@
       "it": "Archivio statico delle console Xbox, con una sezione per generazione. Single-page app in HTML, CSS e JavaScript.",
       "en": "A static archive of Xbox consoles, with a section for each generation. A single-page app in HTML, CSS, and JavaScript."
     },
-    "tags": ["JavaScript"],
+    "tags": [
+      "JavaScript"
+    ],
     "liveUrl": "https://xbox.byluke.org",
     "repoUrl": "https://github.com/LukePalmDev/xbox-archive"
   },
@@ -35,7 +42,9 @@
       "it": "Scraper Python del catalogo pubblico Xbox: recupera i metadati, genera un JSON dei giochi e un sito statico con ricerca, filtri e ordinamento.",
       "en": "A Python scraper of the public Xbox catalog: it collects metadata, writes a games JSON file, and builds a static site with search, filters, and sorting."
     },
-    "tags": ["Python"],
+    "tags": [
+      "Python"
+    ],
     "liveUrl": "https://scraper.byluke.org",
     "repoUrl": "https://github.com/LukePalmDev/xbox-scraper"
   },
@@ -45,7 +54,11 @@
       "it": "Directory di cataloghi, database e marketplace Hot Wheels, con ricerca e filtri per categoria.",
       "en": "A directory of Hot Wheels catalogs, databases, and marketplaces, with search and category filters."
     },
-    "tags": ["HTML", "CSS", "JavaScript"],
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
     "liveUrl": "https://hotwheels.byluke.org",
     "repoUrl": "https://github.com/LukePalmDev/Hot-Wheels"
   },
@@ -55,7 +68,9 @@
       "it": "App per archiviare il guardaroba per abitazione (Milano, Reggio, Sardegna), con un armadio disegnato in stile tecnico. HTML, CSS e JavaScript, senza dipendenze.",
       "en": "An app for filing a wardrobe by home (Milan, Reggio, Sardinia), drawn as a technical closet. HTML, CSS, and JavaScript, with no dependencies."
     },
-    "tags": ["JavaScript"],
+    "tags": [
+      "JavaScript"
+    ],
     "liveUrl": "https://armadio.byluke.org",
     "repoUrl": "https://github.com/LukePalmDev/Armadio"
   },
@@ -65,7 +80,9 @@
       "it": "Galleria statica di dodici ritratti, ciascuno associato a una divinità dell'Olimpo.",
       "en": "A static gallery of twelve portraits, each paired with an Olympian deity."
     },
-    "tags": ["HTML"],
+    "tags": [
+      "HTML"
+    ],
     "liveUrl": "https://olimpo.byluke.org",
     "repoUrl": "https://github.com/LukePalmDev/Olimpo-di-VU"
   },
@@ -75,7 +92,10 @@
       "it": "Monitoraggio dei prezzi dei videogiochi usati su CEX Italia: scraping, storico in SQLite, dashboard e notifiche Telegram.",
       "en": "Tracks used video-game prices on CEX Italy: scraping, a SQLite price history, a dashboard, and Telegram notifications."
     },
-    "tags": ["Python", "SQLite"],
+    "tags": [
+      "Python",
+      "SQLite"
+    ],
     "liveUrl": "https://cex.byluke.org",
     "repoUrl": "https://github.com/LukePalmDev/cex-price-tracker"
   },
@@ -85,7 +105,9 @@
       "it": "Sincronizza i segnalibri di X in un archivio locale e pubblica un sito statico dei post salvati, con analisi tramite Gemini.",
       "en": "Syncs X bookmarks into a local archive and publishes a static site of saved posts, with analysis through Gemini."
     },
-    "tags": ["Python"],
+    "tags": [
+      "Python"
+    ],
     "liveUrl": "https://bookmarks.byluke.org",
     "repoUrl": "https://github.com/LukePalmDev/bookmarks-x"
   },
@@ -95,7 +117,9 @@
       "it": "Catalogo curato di circa 93 strumenti di intelligenza artificiale, organizzati in 10 categorie e aggiornato a mano.",
       "en": "A curated catalog of about 93 AI tools, organized into 10 categories and updated by hand."
     },
-    "tags": ["HTML"],
+    "tags": [
+      "HTML"
+    ],
     "liveUrl": "https://ai.byluke.org",
     "repoUrl": "https://github.com/LukePalmDev/ai-catalog"
   },
@@ -105,9 +129,23 @@
       "it": "Remix salsa di Exotica e pagina per costruire la coreografia: pentagramma a basi, player e mosse. L'audio non è incluso.",
       "en": "A salsa remix of Exotica and a page for building the choreography: a staff of bases, a player, and the moves. The audio is not included."
     },
-    "tags": ["JavaScript"],
+    "tags": [
+      "JavaScript"
+    ],
     "liveUrl": "https://musicremix.byluke.org",
     "repoUrl": "https://github.com/LukePalmDev/MusicRemix"
+  },
+  {
+    "name": "Misure",
+    "description": {
+      "it": "Registro personale delle misure e degli andamenti, consultabile come sito statico.",
+      "en": "A personal log of measurements and trends, published as a static site."
+    },
+    "tags": [
+      "HTML"
+    ],
+    "liveUrl": "https://bia.byluke.org",
+    "repoUrl": "https://github.com/LukePalmDev/bia"
   },
   {
     "name": "Xbox Tracker",
@@ -115,8 +153,10 @@
       "it": "Tracker dei prezzi delle console Xbox su più fonti: scraping, classificazione degli annunci, stima del fair value e notifiche.",
       "en": "A multi-source price tracker for Xbox consoles: scraping, listing classification, a fair-value estimate, and notifications."
     },
-    "tags": ["Python"],
-    "liveUrl": null,
+    "tags": [
+      "Python"
+    ],
+    "liveUrl": "https://trader.byluke.org",
     "repoUrl": null
   },
   {
@@ -125,8 +165,34 @@
       "it": "Estrae i prompt dai post di X e li salva come file Markdown bilingui, inglese e italiano, organizzati per argomento.",
       "en": "Extracts prompts from X posts and saves them as bilingual Markdown files, English and Italian, organized by topic."
     },
-    "tags": ["Python"],
+    "tags": [
+      "Python"
+    ],
     "liveUrl": null,
     "repoUrl": "https://github.com/LukePalmDev/code-x-prompt"
+  },
+  {
+    "name": "Bookmarks-IG",
+    "description": {
+      "it": "Archivio dei segnalibri di Instagram sul Mac mini. Si apre solo dai dispositivi collegati a Tailscale, per esempio il MacBook.",
+      "en": "An Instagram bookmarks archive on the Mac mini. It opens only from devices connected to Tailscale, for example the MacBook."
+    },
+    "tags": [
+      "Python"
+    ],
+    "liveUrl": "https://mac-mini.tail8283c6.ts.net:8443",
+    "repoUrl": null,
+    "group": "private"
+  },
+  {
+    "name": "Home Assistant",
+    "description": {
+      "it": "Home Assistant di casa. Si apre solo dai dispositivi collegati a Tailscale, per esempio il MacBook.",
+      "en": "Home Assistant for the house. It opens only from devices connected to Tailscale, for example the MacBook."
+    },
+    "tags": [],
+    "liveUrl": "https://homeassistant.tail8283c6.ts.net",
+    "repoUrl": null,
+    "group": "private"
   }
 ]

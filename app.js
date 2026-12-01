@@ -4,7 +4,10 @@
       tagline:
         "Studente di Economia all'Università degli Studi di Milano. Costruisce progetti personali: archivi, siti e strumenti.",
       sites: "Siti",
-      sitesLead: "Pubblicati su GitHub Pages.",
+      sitesLead: "Sui sottodomini byluke.org.",
+      private: "Privato (Tailscale)",
+      privateLead:
+        "Funzionano solo dai dispositivi collegati a Tailscale, per esempio il MacBook.",
       code: "Codice",
       codeLead: "Senza sito pubblico: solo il repository.",
       live: "Sito",
@@ -20,7 +23,10 @@
       tagline:
         "Economics student at the University of Milan. He builds side projects: archives, sites, and tools.",
       sites: "Sites",
-      sitesLead: "Published on GitHub Pages.",
+      sitesLead: "On byluke.org subdomains.",
+      private: "Private (Tailscale)",
+      privateLead:
+        "These open only from devices connected to Tailscale, for example the MacBook.",
       code: "Code",
       codeLead: "No public site: repository only.",
       live: "Site",
@@ -118,7 +124,7 @@
       var repo = link(project.repoUrl, strings.repo);
       repo.className = "link-repo";
       links.appendChild(repo);
-    } else {
+    } else if (project.group !== "private") {
       var note = document.createElement("span");
       note.className = "card-note";
       note.textContent = strings.privateNote;
@@ -131,17 +137,16 @@
     return article;
   }
 
-  function section(title, lead, items) {
+  function section(headingId, title, lead, items) {
     var block = document.createElement("section");
     block.className = "group";
-    var headingId = "heading-" + (items[0] && items[0].liveUrl ? "sites" : "code");
     block.setAttribute("aria-labelledby", headingId);
 
     var head = document.createElement("div");
     head.className = "group-head";
 
     var heading = document.createElement("h2");
-    heading.id = items[0] && items[0].liveUrl ? "heading-sites" : "heading-code";
+    heading.id = headingId;
     heading.textContent = title;
 
     var count = document.createElement("span");
@@ -171,13 +176,25 @@
     listEl.replaceChildren();
     var strings = copy[lang];
     var sites = projects.filter(function (project) {
-      return project.liveUrl;
+      return project.liveUrl && project.group !== "private";
+    });
+    var privateProjects = projects.filter(function (project) {
+      return project.group === "private";
     });
     var code = projects.filter(function (project) {
-      return !project.liveUrl;
+      return !project.liveUrl && project.group !== "private";
     });
-    if (sites.length) listEl.appendChild(section(strings.sites, strings.sitesLead, sites));
-    if (code.length) listEl.appendChild(section(strings.code, strings.codeLead, code));
+    if (sites.length) {
+      listEl.appendChild(section("heading-sites", strings.sites, strings.sitesLead, sites));
+    }
+    if (privateProjects.length) {
+      listEl.appendChild(
+        section("heading-private", strings.private, strings.privateLead, privateProjects)
+      );
+    }
+    if (code.length) {
+      listEl.appendChild(section("heading-code", strings.code, strings.codeLead, code));
+    }
   }
 
   function showError() {

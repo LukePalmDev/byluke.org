@@ -56,7 +56,7 @@ def card_lines(project):
         lines.append(
             line(8, f'<a class="link-repo" href="{esc(repo)}">GitHub</a>')
         )
-    else:
+    elif project.get("group") != "private":
         lines.append(line(8, '<span class="card-note">Il codice è privato.</span>'))
     lines.extend(
         [
@@ -83,17 +83,41 @@ def section_lines(heading_id, title, lead, projects):
     return lines
 
 
+def is_private(project):
+    return project.get("group") == "private"
+
+
 def render(projects):
-    sites = [project for project in projects if project.get("liveUrl")]
-    code = [project for project in projects if not project.get("liveUrl")]
+    sites = [
+        project
+        for project in projects
+        if project.get("liveUrl") and not is_private(project)
+    ]
+    private = [project for project in projects if is_private(project)]
+    code = [
+        project
+        for project in projects
+        if not project.get("liveUrl") and not is_private(project)
+    ]
     lines = []
     if sites:
         lines.extend(
             section_lines(
                 "heading-sites",
                 "Siti",
-                "Pubblicati su GitHub Pages.",
+                "Sui sottodomini byluke.org.",
                 sites,
+            )
+        )
+    if private:
+        if lines:
+            lines.append("")
+        lines.extend(
+            section_lines(
+                "heading-private",
+                "Privato (Tailscale)",
+                "Funzionano solo dai dispositivi collegati a Tailscale, per esempio il MacBook.",
+                private,
             )
         )
     if code:
